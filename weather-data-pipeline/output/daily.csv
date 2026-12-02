@@ -1,0 +1,7 @@
+location,day,hours,avg_temp_c,avg_humidity_pct,max_wind_kmh
+Frankfurt,2025-01-01,24,8.0,72.0,15.0
+Munich,2025-01-01,24,7.0,72.0,14.0
+Stuttgart,2025-01-01,23,6.21,71.37,13.0
+Frankfurt,2025-01-02,24,8.0,72.0,15.0
+Munich,2025-01-02,24,7.0,72.0,14.0
+Stuttgart,2025-01-02,24,6.0,72.0,13.0
